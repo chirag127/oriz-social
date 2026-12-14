@@ -1,0 +1,16 @@
+{
+  "$schema": "https://oriz.in/oriz.schema.json",
+  "name": "Social",
+  "path": "/social/",
+  "category": "social",
+  "description": "ORIZ social category. Holds the community features (comments, discussion pages) for the ORIZ sites.",
+  "status": "live",
+  "icon": "folder",
+  "items": [
+    {
+      "name": ".gitkeep",
+      "path": "/social/.gitkeep/",
+      "status": "planned"
+    }
+  ]
+}
