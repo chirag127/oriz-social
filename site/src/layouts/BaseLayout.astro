@@ -1,19 +1,35 @@
 ---
 import '~/styles/global.css';
-import Base from '@chirag127/oriz-shell/BaseLayout.astro';
-import Footer from '@chirag127/oriz-shell/Footer.astro';
-import Header from '@chirag127/oriz-shell/Header.astro';
+import PageFrame from '@chirag127/oriz-shell/PageFrame.astro';
 
 interface Props { title?: string; description?: string }
 const { title = 'Social', description = 'ORIZ social: community features for the ORIZ sites.' } = Astro.props;
-const nav = [
-  { label: 'Social', href: '/social/' },
+const name = 'Oriz Social';
+// The build writes out/index.html; the deploy serves it under /social/. Mark the current page by its served path.
+const currentPath = `/social${Astro.url.pathname}`;
+// Header nav: section home first. Everything else goes under "More tools".
+const nav = [{ label: 'Social', href: '/social/' }];
+const tools = [
   { label: 'All tools', href: '/tools/' },
+  { label: 'Oriz home', href: '/' },
 ];
 ---
 
-<Base title={title} description={description} siteName="ORIZ Social" siteUrl="https://oriz.in" jsonLd={[]}>
-  <Header slot="header" name="ORIZ Social" homeHref="/social/" section="Social" nav={nav} />
+<PageFrame
+  title={title}
+  description={description}
+  siteName={name}
+  siteUrl="https://oriz.in"
+  jsonLd={[]}
+  header={{ name, homeHref: '/social/', section: 'Social', nav, tools, currentPath }}
+  footer={{
+    name,
+    blurb: 'Community features for ORIZ.',
+    sectionTitle: 'Social',
+    links: nav,
+    more: [{ label: 'All tools', href: '/tools/' }],
+    credit: 'Community content is user generated.',
+  }}
+>
   <slot />
-  <Footer slot="footer" name="ORIZ Social" blurb="Community features for ORIZ." sectionTitle="Social" links={nav} toolsTitle="Social" tools={[]} more={[]} credit="Community content is user generated." />
-</Base>
+</PageFrame>
