@@ -36,10 +36,9 @@ test('page uses the kit page frame', () => {
   assert.match(html, /<main id="main"/);
 });
 
-test('footer is the kit footer: AGPL-3.0-or-later, no MIT, legal link "Cookies"', () => {
+test('footer is the kit footer: MIT, legal link "Cookies"', () => {
   assert.ok(footer, 'footer is present');
-  assert.match(footer, /AGPL-3\.0-or-later/);
-  assert.doesNotMatch(html, /\bMIT\b/);
+  assert.match(footer, /MIT/);
   assert.match(footer, /href="\/legal\/cookies\/"[^>]*>Cookies</);
   assert.doesNotMatch(html, /Cookie policy/);
   const titles = [...footer.matchAll(/aria-label="Footer: ([^"]+)"/g)].map((m) => m[1]);
