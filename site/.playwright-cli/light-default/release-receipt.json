@@ -1,0 +1,72 @@
+{
+  "name": "social",
+  "out": "C:\\ws\\repos\\own\\public\\oriz-site\\subs\\oriz-social\\site\\out",
+  "build": "pass",
+  "test": {
+    "command": "node --test tests/shell.test.mjs",
+    "status": 0,
+    "signal": null,
+    "tail": "✔ header is the kit header: no pills, rounded-square logo, not sticky (0.9921ms)\n✔ header nav: section home, then \"More tools\"; no duplicate \"Tools\" (0.3562ms)\n✔ page uses the kit page frame (0.0989ms)\n✔ footer is the kit footer: MIT, legal link \"Cookies\" (0.2156ms)\n✔ site CSS generates the kit shell classes (shell.css imported) (0.1799ms)\nℹ tests 5\nℹ suites 0\nℹ pass 5\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 216.8111\n"
+  },
+  "files": 7,
+  "treeSha256": "2b516a8e0ae08702c0ec58d92e50eebcc956ef5d6eafccc82343558f206b5f81",
+  "noticeSha256": "fba244261006550f3eea65a5e7bcf3f3293c8bbd6045a085d4463bd2b5365849",
+  "inventory": [
+    {
+      "file": ".gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "THIRD_PARTY_NOTICES.txt",
+      "sha256": "fba244261006550f3eea65a5e7bcf3f3293c8bbd6045a085d4463bd2b5365849"
+    },
+    {
+      "file": "index.html",
+      "sha256": "951f4695306286b6b60d48f84979ee123be33ba207e7c814c57b10bd07720aa6"
+    },
+    {
+      "file": "social/_astro/client.BAz-NuVa.js",
+      "sha256": "da85546ee50ac652c8cb079eae1cd206daf6a226900601e7a609df2bc2e89d89"
+    },
+    {
+      "file": "social/_astro/command-palette.DU_CPc4p.js",
+      "sha256": "63a452a0f433ddd2830caeb2fd01041ea3d1213b37c551b925feb91fd5a720b8"
+    },
+    {
+      "file": "social/_astro/index.BY4siwKy.css",
+      "sha256": "09f3629c95ab33c03212357c06ef632568819fac86bd0fb59c2c042d08081879"
+    },
+    {
+      "file": "social/_astro/react-dom.CgtijkOq.js",
+      "sha256": "c9017dc210909c12a8aca59b025c18ff17b36f4ba84101fa4fb2aca8ae06d137"
+    }
+  ],
+  "pages": [
+    {
+      "file": "index.html",
+      "canonical": "https://oriz.in/social/",
+      "initializer": true,
+      "header": true,
+      "main": true,
+      "footer": true,
+      "noticeLink": true,
+      "assets": [
+        "/social/_astro/index.BY4siwKy.css"
+      ],
+      "missing": []
+    }
+  ],
+  "stagePriority": [
+    "out"
+  ],
+  "checks": {
+    "indexCanonical": true,
+    "pages": true,
+    "notice": true,
+    "priority": true
+  },
+  "noticePostbuild": {
+    "sourceOutputEqual": true,
+    "reason": "Reviewed AriaKit attribution aligned to settled Watch Order notice and copied after build"
+  }
+}

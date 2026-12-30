@@ -1,0 +1,11 @@
+{
+  "name": "social",
+  "canonical": "https://oriz.in/social/",
+  "light": true,
+  "startupWrites": [],
+  "href": "/social/THIRD_PARTY_NOTICES.txt",
+  "status": 200,
+  "noticeSha256": "678438f034b38ecaa5afcefff5b7b974e50a6c550b929b57054f864e813559ee",
+  "matchesFile": true,
+  "pass": true
+}
